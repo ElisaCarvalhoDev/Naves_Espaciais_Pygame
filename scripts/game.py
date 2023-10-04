@@ -289,3 +289,6 @@ class Explosion(Obj):
             self.kill()
             self.ticks=0
         return super().update()
+    
+
+    print("Hello World!")
