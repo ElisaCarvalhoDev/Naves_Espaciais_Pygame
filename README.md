@@ -14,3 +14,4 @@ Jogo desenvolvido em Python com Pygame, na aula de tópicos especiais, durante o
 [![Código-fonte](https://img.shields.io/badge/Código_fonte-181717?style=for-the-badge&logo=github)](https://github.com/elisacarvalhodev/JogoNaveEspacialPygameTopicos.especiais)
 
 Jogue diretamente pelo navegador, sem necessidade de instalação.
+Pressione ENTER para iniciar o jogo. Os tiros são disparados através do space e a movimentação através das teclas wasd
