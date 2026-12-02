@@ -1,5 +1,12 @@
+import asyncio
+
 from scripts.startgame import StartGame
 
-if __name__ == "__main__":
+
+async def main():
     game = StartGame()
-    game.run()
+    await game.run()
+
+
+if __name__ == "__main__":
+    asyncio.run(main())

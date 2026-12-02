@@ -1,4 +1,6 @@
-import pygame, sys
+import asyncio
+
+import pygame
 from scripts.scene import Scene
 from scripts.menu import Menu
 from scripts.game import Game
@@ -23,7 +25,7 @@ class StartGame:
         #parte 1 - FPS
         self.fps =pygame.time.Clock()
 
-    def run(self):
+    async def run(self):
 
         while True:
 
@@ -43,7 +45,7 @@ class StartGame:
                 #fecha o jogo
                 if event.type == pygame.QUIT:
                     pygame.quit()
-                    sys.exit()
+                    return
                 #chama o método de eventos da cena
                 self.current_scene.events(event)
 
@@ -53,3 +55,4 @@ class StartGame:
             #self.current_scene.draw(self.display)
             self.current_scene.update()
             pygame.display.flip()
+            await asyncio.sleep(0)
